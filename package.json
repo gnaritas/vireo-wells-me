@@ -1,0 +1,9 @@
+{
+  "name": "vireo-wells-me-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vireo — Wells, Maine. Static site + Node server (static serving, pixel, form relay).",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {}
+}
