@@ -1,0 +1,10 @@
+2026-11-27 run (t_5542527b, attempt on this session):
+- GPU gate idle at claim; no-site re-verify done at dispatch (variant matrix + Verisign RDAP + vireorestaurant.com Wix-attached-no-site + brand SERP) — claim holds.
+- Template v2 build: 9 pages (home, menu hub, dinner detail, bar detail, visit, contact, privacy, 404, thanks) from GBP+FB+PFM verified facts only. Custom design: dark pine palette, songbird wordmark, keyless map embed.
+- make_og.py: OG card 1200x630 with baked facts; fit assertions added after vision caught text/art collision.
+- Railway: dedicated project vireo-wells-me (no co-host flip needed — new project slot free); up -y -w; BREVO_API_KEY set (xkeysib clean extract); domain created + renamed to vireo-wells-me-demo (update --domain requires the CURRENT URL as positional; bare id errors "Service domain not found").
+- server.js OPEN/CONTACT JSON event lines added to /open pixel handler + contact route (funnel_aggregate contract).
+- Deploy walk 17/17 PASS; _verify PASS live; form relay 303/201 MAILSENT; render sweep 18 shots overflow 0; vision battery 5 checks + targeted rechecks; claims adjudicated by DOM/pixel probes (1 real defect: og bird overlap — fixed; rest refuted with rects/colors).
+- PFM column re-extracted 2026-11-27: all staff/program claims on-site confirmed from primary source.
+- Redeployed after og fix; live og sha == local sha.
+- OUTSIDE recipient send window (America/New_York, evening) — pitch staged, card parked scheduled for next 07:30 shop-local wake.

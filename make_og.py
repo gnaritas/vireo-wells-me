@@ -71,13 +71,13 @@ def bezier(p0, p1, p2, p3, n=40):
 
 # branch across lower right + leaves
 d.line(bezier((640, 470), (790, 430), (990, 445), (1152, 396)), fill=MOSS, width=4)
-for leaf_root, dx in [((735, 447), 26), ((935, 438), 26), ((1060, 416), 22)]:
+for leaf_root, dx in [((735, 447), 26), ((1040, 432), 26), ((1115, 404), 22)]:
     lx, ly = leaf_root
     d.line(bezier((lx, ly), (lx + 6, ly - 24), (lx + dx, ly - 30), (lx + dx + 10, ly - 24)), fill=MOSS, width=3)
     d.line(bezier((lx + dx + 10, ly - 24), (lx + dx - 2, ly - 8), (lx + dx - 12, ly - 4), (lx, ly)), fill=MOSS, width=3)
 
 # songbird line art (brass) on the branch
-bx, by = 862, 380  # body center above branch
+bx, by = 990, 380  # body center above branch
 # body arc
 d.line(bezier((bx - 62, by + 12), (bx - 30, by - 34), (bx + 24, by - 42), (bx + 48, by - 24)), fill=BRASSHOT, width=4)
 d.line(bezier((bx + 48, by - 24), (bx + 34, by + 4), (bx - 20, by + 10), (bx - 62, by + 12)), fill=BRASSHOT, width=4)
@@ -124,6 +124,7 @@ d.text((x, 322), sub, font=f_sub, fill=SAGE)
 d.text((x, 372), sub2, font=f_sub, fill=SAGE)
 lens = max(d.textlength(sub, font=f_sub), d.textlength(sub2, font=f_sub))
 assert x + lens <= 1128, f"subline too wide: {x + lens}"
+assert x + lens < 990 - 62 - 10, f"subline runs into bird art zone: {x + lens}"
 
 # hours + phone
 f_hrs = SANS(27, bold=True)

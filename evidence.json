@@ -1,0 +1,49 @@
+{
+  "card": "t_5542527b",
+  "slug": "vireo-wells-me",
+  "verified_at": "2026-11-27T18:30:00-08:00",
+  "deploy": {
+    "railway_project": "6bd7b850-017c-47dc-bfc3-7e55e0009fb8",
+    "railway_service": "c8082914-790a-4c07-b628-7fd2fc02764b",
+    "origin": "https://vireo-wells-me-demo.up.railway.app",
+    "gh": "https://github.com/gnaritas/vireo-wells-me",
+    "noindex": "meta robots noindex,nofollow + X-Robots-Tag on every served page incl. 404/thanks/assets (verified per response header)"
+  },
+  "curl_walk": {
+    "result": "17/17 PASS",
+    "pages_200": ["/", "/menu", "/new-american-dinner-wells", "/cocktail-bar-wells", "/visit", "/contact", "/privacy", "/thanks", "/style.css", "/og.png", "/pixel.gif", "/favicon.svg", "/sitemap.xml", "/robots.txt", "/healthz"],
+    "custom_404": "/nonexistent-xyz 404 text/html + noindex",
+    "pixel_route": "GET /open?t=<token> -> 200 image/gif 43B",
+    "titles_correct": true,
+    "weights_kb_per_page_max": 46
+  },
+  "verify_script": {"cmd": "python3 /Users/rleon/sites/_verify.py public <origin>", "status": "PASS", "pages": 9},
+  "render_sweep": {
+    "pages": 9, "viewports": [1280, 390], "shots": 18,
+    "dom_gate": "PASS overflow_px=0 all pages; headers visible; iframes: 1 on index/visit/contact (map, keyed gate); console errors: only expected 404 on /nonexistent-xyz"
+  },
+  "vision_battery": {
+    "model": "google/gemini-2.5-flash via OpenRouter, temperature 0.2",
+    "index_desktop_hero": "CLEAN",
+    "claims_adjudicated": [
+      {"claim": "eyebrow clipped right @390", "verdict": "REFUTED", "proof": "rect [44,346] inside inner 390; doc_sw 390"},
+      {"claim": "nav overlaps tel button @390", "verdict": "REFUTED", "proof": "tel bottom y52 < nav top y70"},
+      {"claim": "chip text 'pm' orphan line", "verdict": "ACCEPTED-COSMETIC", "proof": "chip 2-line pill h62, scrollW==clientW (no overflow)"},
+      {"claim": "tagline contrast unreadable", "verdict": "REFUTED", "proof": "fg rgb(184,204,186) sage on dark pine gradient"},
+      {"claim": "send button clipped @390", "verdict": "REFUTED", "proof": "btn right 319 < 390, scrollW 390"},
+      {"claim": "Visit+Contact both active underline inconsistency", "verdict": "REFUTED", "proof": "only Visit carries class 'on'; Contact rgba(0,0,0,0) border"},
+      {"claim": "directions button color mismatch", "verdict": "REFUTED", "proof": "both a.btn computed rgb(18,38,25)"},
+      {"claim": "og.png subline overlaps bird art", "verdict": "CONFIRMED-FIXED", "proof": "sub2 ends x=902, bird body was bx-62=800; bird shifted bx 862->990, leaves re-seated, new fit assertion added; og regenerated"},
+      {"claim": "og bar text clipped (recheck)", "verdict": "REFUTED", "proof": "bar strings 596px in 1076px bar; focused crop recheck CLEAN"},
+      {"claim": "og period touches branch (recheck)", "verdict": "REFUTED", "proof": "descender bottom ~412 vs branch y~436 at x=900 — 20+px clearance"}
+    ]
+  },
+  "form_relay": {
+    "post_contact": "303 -> /thanks",
+    "brevo": "201 MAILSENT (messageId 0196bba1-4c1e-41f3-9b9c-4224450e471c)",
+    "json_log_lines": "OPEN + CONTACT events emitted by server.js (funnel format)"
+  },
+  "fact_recheck_2026_11_27": "Portland Food Map Maine dining digest re-extracted live: chef Daniel Bowden (ex Pilots Cove Cafe, Sanford), GM Travis Kay (bar program, cocktail focus, wines + packaged beers), New American, address + hours Tue-Sat 4:30-9:30 — every on-site claim sourced.",
+  "og_sha256_live_eq_local": "5538b304981351c81f5b3b629d7be08abe351ebd5017c219d5e05b84b10977af",
+  "sibling_survival": "office-lounge-demo.up.railway.app 200 with own title after domain op; capitol-locksmith-demo 200"
+}
